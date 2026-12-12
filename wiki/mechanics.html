@@ -1,0 +1,14 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>Game Mechanics</title>
+<style>body{font-family:Georgia,serif;max-width:720px;margin:2em auto;background:#050510;color:#c9d4e0}a{color:#4aa8ff}code{background:#141a2e;padding:1px 4px}</style></head>
+<body><p><a href="index.html">&larr; Wiki</a></p>
+<h1>Game Mechanics</h1>
+<ul>
+<li><b>Thrust</b> — hold Space or mouse button to accelerate upward; release to coast.</li>
+<li><b>Steering</b> — A/D or arrow keys for lateral movement.</li>
+<li><b>Fuel</b> — drains while thrusting (10/s), regenerates while coasting (8/s); 100 capacity.</li>
+<li><b>Hull</b> — 3 hits from asteroids; brief invulnerability after each hit.</li>
+<li><b>Asteroids</b> — spawn at top, scroll faster the faster you travel; must be dodged.</li>
+<li><b>Rivals</b> — three AI racers progress on the same distance track.</li>
+<li><b>Race end</b> — reach the Moon (victory + placement), lose all hull (game over), or a rival lands first.</li>
+</ul>
+<p>Logic lives in <code>game/js/sim.js</code> (DOM-free, headlessly tested).</p></body></html>
