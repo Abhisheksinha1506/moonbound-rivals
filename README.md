@@ -8,6 +8,9 @@ Dodge asteroids, manage fuel and beat three rivals to a Moon landing.
 
 **Play it:** https://moonbound-rivals.vercel.app
 
+
+![moonbound-rivals Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Vertical thrust racing** — hold to accelerate toward the Moon, release to coast.
