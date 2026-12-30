@@ -8,29 +8,7 @@ Dodge asteroids, manage fuel and beat three rivals to a Moon landing.
 
 **Play it:** https://moonbound-rivals.vercel.app
 
-![moonbound-rivals Architecture](docs/architecture.svg)
-
-<details>
-<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
-
-```mermaid
-flowchart TB
-    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
-        UI["render.js, fx.js"]
-    end
-    subgraph Core["2. Audited Code Modules"]
-        Logic["resize, begin, sky, moon"]
-    end
-    subgraph Data["3. State, Assets & Integrations"]
-        Store["Three.js"]
-        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
-    end
-    UI -->|"Invokes / Events"| Logic
-    Logic -->|"Reads / Writes"| Store
-    Logic -.->|"Audit Finding"| Audit
-```
-
-</details>
+![Screenshot of Moonbound Rivals](docs/screenshot.jpg)
 
 ## Features
 
